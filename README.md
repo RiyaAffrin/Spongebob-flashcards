@@ -1,8 +1,8 @@
-# Web Development Project 2 - *Name of App Here*
+# Web Development Project 3 - *SpongeBob Trivia Flashcards*
 
 Submitted by: Riya Affrim
 
-This web app: a simple Spongebob flashcard trivia 
+This web app: a SpongeBob flashcard trivia game where you guess the answer, get feedback, and move through the cards.
 
 Time spent: 5 hours spent in total
 
@@ -10,38 +10,25 @@ Time spent: 5 hours spent in total
 
 The following **required** functionality is completed:
 
-
-- [ ] **The app displays the title of the card set, a short description, and the total number of cards**
-  - [ ] Title of card set is displayed 
-  - [ ] A short description of the card set is displayed 
-  - [ ] A list of card pairs is created
-  - [ ] The total number of cards in the set is displayed 
-  - [ ] Card set is represented as a list of card pairs (an array of dictionaries where each dictionary contains the question and answer is perfectly fine)
-- [ ] **A single card at a time is displayed**
-  - [ ] Only one half of the information pair is displayed at a time
-- [ ] **Clicking on the card flips the card over, showing the corresponding component of the information pair**
-  - [ ] Clicking on a card flips it over, showing the back with corresponding information 
-  - [ ] Clicking on a flipped card again flips it back, showing the front
-- [ ] **Clicking on the next button displays a random new card**
+- [x] The user can enter a guess into an input box, with visual feedback for correct and incorrect answers
+- [x] The user can navigate through an ordered list of cards with next/back buttons that grey out at the ends (no wrap-around)
 
 The following **optional** features are implemented:
 
-- [ ] Cards contain images in addition to or in place of text
-  - [ ] Some or all cards have images in place of or in addition to text
-- [ ] Cards have different visual styles such as color based on their category
-  - Example categories you can use:
-    - Difficulty: Easy/medium/hard
-    - Subject: Biology/Chemistry/Physics/Earth science
+- [x] A shuffle button randomizes the order of the cards
+- [x] Answers are counted correct even with case or punctuation differences
+- [x] A counter displays the current and longest streak of correct answers
+- [x] A user can mark a card as mastered to remove it from the deck
 
 The following **additional** features are implemented:
 
-* [ ] List anything else that you added to improve the site's functionality!
+* [x] Card position counter (e.g. "3 / 12") and Enter key to submit
 
 ## Video Walkthrough
 
 Here's a walkthrough of implemented required features:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='walkthrough2.gif' title='Video Walkthrough' width='400' alt='Video Walkthrough' />
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with gifcap
